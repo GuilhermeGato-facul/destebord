@@ -1,0 +1,1 @@
+<p>&copy; <?php echo date('Y'); ?> Desenvolvido na Aula Web I</p>

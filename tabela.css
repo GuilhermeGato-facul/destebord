@@ -1,0 +1,212 @@
+/* Cabeçalho da página da tabela */
+.header-content {
+    margin-bottom: 25px;
+}
+
+.header-content h2 {
+    color: #101820;
+    font-size: 28px;
+    margin-bottom: 6px;
+}
+
+.header-content p {
+    color: #65717c;
+    font-size: 15px;
+}
+
+/* Área da tabela */
+.table-responsive {
+    background-color: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(16, 24, 32, 0.12);
+    overflow-x: auto;
+    border: 1px solid #dde5ec;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #101820;
+    color: #ffffff;
+    padding: 16px;
+    text-align: left;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+}
+
+td {
+    padding: 16px;
+    border-bottom: 1px solid #e5e9ef;
+    font-size: 14px;
+    color: #3d4650;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f6f9fc;
+}
+
+tbody tr:hover {
+    background-color: #e9f8fc;
+}
+
+/* Status */
+.badge {
+    padding: 6px 13px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.badge.ativo {
+    background-color: #d9f8e8;
+    color: #16824a;
+}
+
+/* Botão editar */
+.btn-icon {
+    background: #e1f7fb;
+    border: none;
+    color: #007f99;
+    cursor: pointer;
+    font-size: 15px;
+    width: 38px;
+    height: 38px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.btn-icon:hover {
+    background: #00a8cc;
+    color: white;
+    transform: scale(1.08);
+}
+
+/* Formulário de cadastro de usuário */
+.card-form {
+    background: #ffffff;
+    max-width: 750px;
+    margin: 20px auto;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 12px 32px rgba(16, 24, 32, 0.12);
+    border-top: 6px solid #00a8cc;
+}
+
+.form-header {
+    margin-bottom: 28px;
+    border-bottom: 1px solid #dde5ec;
+    padding-bottom: 18px;
+    text-align: left;
+}
+
+.form-header h2 {
+    color: #101820;
+    font-size: 25px;
+    margin-bottom: 8px;
+}
+
+.form-header p {
+    color: #65717c;
+    font-size: 15px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.form-row {
+    display: flex;
+    gap: 20px;
+}
+
+.flex-1 {
+    flex: 1;
+}
+
+label {
+    font-weight: bold;
+    color: #101820;
+    font-size: 14px;
+}
+
+input,
+select {
+    padding: 13px;
+    border: 1px solid #c9d4df;
+    border-radius: 12px;
+    background: #f8fafc;
+    transition: 0.3s;
+    font-size: 14px;
+}
+
+input:focus,
+select:focus {
+    border-color: #00a8cc;
+    outline: none;
+    background: #ffffff;
+    box-shadow: 0 0 0 4px rgba(0, 168, 204, 0.15);
+}
+
+/* Botões do formulário */
+.form-actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+.btn-save {
+    background-color: #00a8cc;
+    color: white;
+    border: none;
+    padding: 13px 26px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-save:hover {
+    background-color: #007f99;
+    transform: translateY(-2px);
+}
+
+.btn-cancel {
+    background-color: #e8edf3;
+    color: #3d4650;
+    border: none;
+    padding: 13px 26px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-cancel:hover {
+    background-color: #cfd8e3;
+    color: #101820;
+    transform: translateY(-2px);
+}
+
+/* Responsivo */
+@media (max-width: 700px) {
+    .form-row {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    .form-actions {
+        flex-direction: column;
+    }
+
+    .btn-save,
+    .btn-cancel {
+        width: 100%;
+    }
+}
